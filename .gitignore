@@ -29,3 +29,10 @@ nbproject/private/
 .vscode/
 dist/
 ferramentas/
+
+# Plataforma de chat: chaves e certificados TLS são gerados por seguranca/gerar-certificado
+# (a chave privada do middleware nunca vai para o repositório)
+plataforma-chat/seguranca/*.p12
+plataforma-chat/seguranca/*.pem
+plataforma-chat/chat_cliente_flutter/assets/middleware.pem
+logs/
